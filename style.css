@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    background-image: url('https://cdn.pixabay.com/photo/2018/01/19/09/14/nature-3092017_1280.jpg');
+}
+h2{
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    background-color: rgba(0, 128, 0, 0.311);
+}
+
+div{
+    border-radius: 20px;
+}
+
+#parent{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+#child1{
+    position: relative;
+    width: 250px;
+    height: 400px;
+    background-image: url('1.jpg');
+    transform: rotate(45deg);
+    transition: transform 0.5s;
+    background-size: 100% 100%;
+
+}
+
+#child1:hover{
+    z-index: 2;
+    transform: rotate(360deg);
+}
+
+#child2{
+    position: relative;
+    left: -150px;
+    width: 250px;
+    height: 400px;
+    background-image: url('2.jpg');
+     transform: rotate(45deg);
+     transition: transform 0.5s;
+    background-size: 100% 100%;
+
+}
+
+#child2:hover{
+    z-index: 2;
+    transform: rotate(360deg);
+}
+
+#child3{
+    position: relative;
+    left: -280px;
+    width: 250px;
+    height: 400px;
+    background-image: url('3.jpg');
+    transform: rotate(45deg);
+    transition: transform 0.5s;
+    background-size: 100% 100%;
+}
+
+#child3:hover{
+    z-index: 2;
+    transform: rotate(360deg);
+}
